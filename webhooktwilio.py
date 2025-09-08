@@ -13,3 +13,7 @@ def voice():
     </Response>
     """
     return Response(twiml, mimetype="text/xml")
+
+if __name__ == "__main__":
+    # Dev mode: public port 5000 (chạy trực tiếp)
+    app.run(host="0.0.0.0", port=5099)
