@@ -9,7 +9,7 @@ def voice():
   <Start>
     <Stream url="wss://4skale.com/media"/>
   </Start>
-  <Say voice="alice">Bạn đã kết nối. Hãy nói đi!</Say>
+  <Say voice="alice">Connected. Please talk!</Say>
   <Redirect>/voice</Redirect>
 </Response>"""
     return Response(twiml, mimetype="text/xml")
