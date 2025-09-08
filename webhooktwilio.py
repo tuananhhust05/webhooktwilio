@@ -10,6 +10,7 @@ def voice():
     <Stream url="wss://4skale.com/media"/>
   </Start>
   <Say voice="alice">Connected. Please talk!</Say>
+  <Pause length="3600"/>
 </Response>"""
     return Response(twiml, mimetype="text/xml")
 
